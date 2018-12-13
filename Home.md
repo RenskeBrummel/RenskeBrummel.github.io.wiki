@@ -3,7 +3,7 @@
 <br>
 Team
 <br>
-Berber Snippe
+Berber Snippe [Architect](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Architect)
 <br>
 Hannah van Weerden --> Product owner
 <br>
