@@ -5,7 +5,7 @@ Team
 <br>
 Berber Snippe [Architect](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Architect)
 <br>
-Hannah van Weerden --> Product owner
+Hannah van Weerden [Product owner](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Product-owner)
 <br>
 Maartje Tjeerdsma --> Frontend developer
 <br>
