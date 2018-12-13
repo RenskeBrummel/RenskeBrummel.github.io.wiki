@@ -1,4 +1,4 @@
-**Welcome Bingo!**
+**Welcome to Bingo!**
 <br>
 Team
 <br>
