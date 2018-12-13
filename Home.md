@@ -3,7 +3,7 @@
 <br>
 Team
 <br>
-Berber Snippe --> Architect
+Berber Snippe
 <br>
 Hannah van Weerden --> Product owner
 <br>
