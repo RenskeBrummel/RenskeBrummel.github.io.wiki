@@ -7,11 +7,11 @@ Berber Snippe [Architect](https://github.com/RenskeBrummel/RenskeBrummel.github.
 <br>
 Hannah van Weerden [Product owner](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Product-owner)
 <br>
-Maartje Tjeerdsma --> Frontend developer
+Maartje Tjeerdsma [Frontend developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Frontend)
 <br>
-Maud Mulder --> Backend developer
+Maud Mulder [Backend developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Backend)
 <br>
-Pleun de Vries --> Frontend developer
+Pleun de Vries [Frontend developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Frontend)
 <br>
-Renske Brummel --> Documentation
+Renske Brummel 
 
