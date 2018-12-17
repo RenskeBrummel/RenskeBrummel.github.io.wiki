@@ -1,7 +1,7 @@
 **Welcome to Bingo!**
 <br>
 <br>
-Team
+**Team**
 <br>
 Berber Snippe [Architect](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Architect)
 <br>
