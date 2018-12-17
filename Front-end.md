@@ -1,6 +1,6 @@
 **Welcome to our Frontend page!
 <br>
-Here you'll find everything you want to know about the codes we used for our frontend.**
+Here you'll find everything you want to know about the codes we used for our frontend.**<br><br>
 Maartje and Pleun are our frontend developers. <br>
 The front developers are responsible for the looks of the game.<br>
 It's their job to make the game look good. Is it attractive to play?<br>
