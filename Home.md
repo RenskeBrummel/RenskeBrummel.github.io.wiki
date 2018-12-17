@@ -10,7 +10,7 @@ Hannah van Weerden [Product owner](https://github.com/RenskeBrummel/RenskeBrumme
 <br>
 Maartje Tjeerdsma [Front-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Front-end)
 <br>
-Maud Mulder [Backend developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Backend)
+Maud Mulder [Back-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Back-end)
 <br>
 Pleun de Vries [Front-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Front-end)
 <br>
