@@ -1,6 +1,7 @@
-**Welcome to Bingo!**
-<br>
-<br>
+**Welcome to Bingo!**<br><br>
+Here you'll find all the steps we took to create our game.<br>
+We're creating our game with the programs Unity and GitHub. 
+<br><br>
 **Team**
 <br>
 Berber Snippe [Architect](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Architect)
