@@ -8,5 +8,4 @@ They make sure every object we need is on screen.<br>
 They create the cards with the numbers and the buttons with the words.<br><br>
 **Start**<br>
 Our first task was creating our main bingo card.<br>
-We decided that we could use a template already created by Unity.
-
+We decided that we could use a template already created by Unity.<br>
