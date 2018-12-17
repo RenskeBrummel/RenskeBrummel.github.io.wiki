@@ -5,5 +5,8 @@ Maartje and Pleun are our frontend developers. <br>
 The front developers are responsible for the looks of the game.<br>
 It's their job to make the game look good. Is it attractive to play?<br>
 They make sure every object we need is on screen.<br>
-They create the cards with the numbers and the buttons with the words.<br>
+They create the cards with the numbers and the buttons with the words.<br><br>
+**Start**<br>
+Our first task was creating our main bingo card.<br>
+We decided that we could use a template already created by Unity.
 
