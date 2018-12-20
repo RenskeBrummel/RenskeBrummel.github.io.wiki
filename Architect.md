@@ -3,7 +3,8 @@
 Here you'll find all the things you want to know about the design of our game.**
 <br><br>
 The architecht is responsible for keeping the overview of the design of our game.<br>
-Berber is the one who translates our ideas into an accessible design and makes sure the developers follow the steps of her design.
+Berber is the one who translates our ideas into an accessible design and makes sure the developers follow the steps of her design.<br>
+She also explains the rules of the game in the *Rules* page.
 <br><br>
 *Minimal Viable Product design* 
 <br><br>
