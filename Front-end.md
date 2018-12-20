@@ -16,8 +16,9 @@ Than the frontend has to be linked to the backend.<br>
 And finally, you also have to make sure there is a button, where the player can click, when he or she has bingo.<br>
 
 *Second card next to the bingo card*<br><br>
+This second card is for the numbers that have already appeared.<br>
 
 
 *Wheel*<br>
-Our second task was to make our wheel, the wheel that generates the numbers for the bingo.<br>
+Our third task was to make our wheel, the wheel that generates the numbers for the bingo.<br>
 
