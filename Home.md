@@ -1,5 +1,6 @@
 **Welcome to Bingo!**<br><br>
 Here you'll find all the steps we took to create our game.<br>
+You can also find out who does what to make this game.<br>
 We're creating our game with the programs Unity and GitHub. 
 <br><br>
 **Team**
