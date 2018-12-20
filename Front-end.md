@@ -10,7 +10,7 @@ They create the cards with the numbers and the buttons with the words.<br>
 *Main card*<br>
 Their first task was creating our main bingo card.<br>
 They decided that we could use a template already created by Unity.<br>
-After Maartje and Pleun got the cart on screen, all they had to do was getting numbers on the card. But this is harder than it seems.<br>
+After Maartje and Pleun got the card (a plane) on screen, all they had to do was getting numbers on the card. But this is harder than it seems.<br>
 You first have to make sure you get the numbers on the card.<br>
 Than the frontend has to be linked to the backend.<br>
 And finally, you also have to make sure there is a button, where the player can click, when he or she has bingo.<br>
@@ -18,6 +18,8 @@ And finally, you also have to make sure there is a button, where the player can 
 *Second card next to the bingo card*<br>
 This second card shows the numbers that have already appeared.<br>
 When a new number comes forward, it will be shown here.<br>
+The player can easily see what numbers they have missed.<br>
+Maartje and Pleun started with a second plane. After that they tried to get 70 balls on the plane.<br>
 
 
 
