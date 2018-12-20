@@ -5,6 +5,6 @@ The back-end developer makes sure that everything you actually can't see while p
 Maud is our hero in giving our objects a purpose and blowing life into our game.<br><br>
 **Main card**<br>
 The first thing our backend developers wanted to do, was create a random number generator.<br>
-The random number generator makes sure that every time a new player wants a new bingo card, all the numbers change random.<br>
-This generator also provides the new ball with a different number.<br>
+The random number generator makes sure that every card gets a new set of random numbers.<br>
+This generator also provides a ball with a nember that hasn't occured yet.<br>
 
