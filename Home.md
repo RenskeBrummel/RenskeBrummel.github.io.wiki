@@ -16,4 +16,5 @@ Pleun de Vries [Front-end developer](https://github.com/RenskeBrummel/RenskeBrum
 <br>
 Renske Brummel Documentation
 
-
+**Game**
+Playing rules 
