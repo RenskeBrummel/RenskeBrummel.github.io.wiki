@@ -18,9 +18,9 @@ And finally, you also have to make sure there is a button, where the player can 
 *Second card next to the bingo card*<br>
 This second card shows the numbers that have already appeared.<br>
 When a new number comes forward, it will be shown here.<br>
-The player can easily see what numbers they have missed.<br>
-Maartje and Pleun started with a second plane. After that they tried to get 70 balls on the plane.<br>
-
+The player can easily see what numbers he or she has missed.<br>
+Maartje and Pleun started with a second card (a second plane). After that they tried to get 70 balls on the plane.<br>
+Their idea was to get the numbers on these balls.<br>
 
 
 *Wheel*<br>
