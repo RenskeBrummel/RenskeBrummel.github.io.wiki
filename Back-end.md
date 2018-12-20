@@ -3,7 +3,7 @@ Here you'll find all the things you want to know about the codes we used for our
 Our back-end developer is responsible for our underlying codes.<br>
 The back-end developer makes sure that everything you actually can't see while playing the game is in place.<br>
 Maud is our hero in giving our objects a purpose and blowing life into our game.<br><br>
-**Main card**<br>
+*Main card*<br>
 The first thing our backend developers wanted to do, was create a random number generator.<br>
 The random number generator makes sure that every card gets a new set of random numbers.<br>
 This generator also provides a ball with a number that hasn't occured yet.<br>
