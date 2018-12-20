@@ -6,5 +6,5 @@ Maud is our hero in giving our objects a purpose and blowing life into our game.
 **Main card**<br>
 The first thing our backend developers wanted to do, was create a random number generator.<br>
 The random number generator makes sure that every card gets a new set of random numbers.<br>
-This generator also provides a ball with a nember that hasn't occured yet.<br>
+This generator also provides a ball with a number that hasn't occured yet.<br>
 
