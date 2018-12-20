@@ -10,14 +10,14 @@ They create the cards with the numbers and the buttons with the words.<br>
 *Main card*<br>
 Their first task was creating our main bingo card.<br>
 They decided that we could use a template already created by Unity.<br>
-After Maartje and Pleun got the cart on screen, all they had to do was getting numbers on the card. But this is harder than it looks.<br>
-You first have to make sure you get the numbers on the cart.<br>
+After Maartje and Pleun got the cart on screen, all they had to do was getting numbers on the card. But this is harder than it seems.<br>
+You first have to make sure you get the numbers on the card.<br>
 Than the frontend has to be linked to the backend.<br>
 And finally, you also have to make sure there is a button, where the player can click, when he or she has bingo.<br>
 
-*Second cart next to the bingo cart*<br>
+*Second card next to the bingo card*<br><br>
 
 
 *Wheel*<br>
-Our second task was to make our wheel, the wheel that creates the numbers for the bingo.<br>
+Our second task was to make our wheel, the wheel that generates the numbers for the bingo.<br>
 
