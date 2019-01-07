@@ -7,3 +7,6 @@ Here you'll find all the things you need to know about the rules of our game.**<
 These are the basic rules of the game. <br>
 If we have enough time, we would like to make a timer.<br>
 This means the player has to get Bingo in time to win. For example within 5 minutes.
+
+Also we would try to give the player a penalty if he or she clicks on the wrong number, a number that has not come up yet.<br>
+The penalty could be 20 seconds off the time you still have.
