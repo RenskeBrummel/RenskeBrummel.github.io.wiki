@@ -15,4 +15,4 @@ Maud Mulder [Back-end developer](https://github.com/RenskeBrummel/RenskeBrummel.
 <br>
 Pleun de Vries [Front-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Front-end)
 <br>
-Renske Brummel Documentation
+Renske Brummel [Head documentation](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Documentation)
