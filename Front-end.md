@@ -25,4 +25,8 @@ Their idea was to get the numbers on these balls.<br>
 
 *Wheel*<br>
 Our third task was to make our wheel, the wheel that generates the numbers for the bingo.<br>
+We made the wheel at the end, because we wanted to be able to create the random numbers first.<br>
+The back-end developers tried to create those random numnbers.
+Once we had those random numbers, we were able to make a wheel.<br>
+
 
