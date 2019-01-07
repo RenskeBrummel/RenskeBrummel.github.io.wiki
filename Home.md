@@ -19,4 +19,4 @@ Renske Brummel Documentation
 
 **Game**
 <br>
-[How to play](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Rules)
+How to play [Rules](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Rules)
