@@ -7,12 +7,12 @@ We also made a page with all the [rules](https://github.com/RenskeBrummel/Renske
 <br>
 Berber Snippe [Architect](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Architect)
 <br>
-Hannah van Weerden [Product owner](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Product-owner)
+Maud Mulder [Back-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Back-end)
 <br>
 Maartje Tjeerdsma [Front-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Front-end)
-<br>
-Maud Mulder [Back-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Back-end)
 <br>
 Pleun de Vries [Front-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Front-end)
 <br>
 Renske Brummel [Head documentation](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Documentation)
+<br>
+Hannah van Weerden [Product owner](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Product-owner)
