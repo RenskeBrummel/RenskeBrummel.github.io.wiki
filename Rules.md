@@ -3,3 +3,7 @@ Here you'll find all the things you need to know about the rules of our game.**<
 1. Every player gets one card.<br>
 2. If you cross of a row of numbers horizontally, vertically or diagonal you have BINGO and you win.<br>
 3. You may only cross off a number of your card if it came out of the random number generator.<br>
+
+These are the basic rules of the game. <br>
+If we have enough time, we would like to make a timer.<br>
+This means the player has to get Bingo in time to win. For example within 5 minutes.
