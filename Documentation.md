@@ -7,4 +7,4 @@ Here you'll find a little bit about my process and the steps I took to create a 
 **Start**<br>
 My first step was reading all the possible options for documentation on Github at [Github guides](https://guides.github.com/), and choosing my way of work.<br>
 I decided to create an new Github repository and work in the wiki so I was able to make an organised review of our process.<br>
-I started with  
+I started to make a page for every  
