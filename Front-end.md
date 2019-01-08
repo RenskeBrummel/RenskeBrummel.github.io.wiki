@@ -1,4 +1,4 @@
-**Welcome to our Front end page!
+**Welcome to our Front-end page!
 <br>
 Here you'll find everything you want to know about the codes we used for our frontend.**<br><br>
 Maartje and Pleun are our frontend developers. <br>
