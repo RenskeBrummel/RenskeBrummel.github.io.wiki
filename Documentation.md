@@ -1,7 +1,7 @@
 **Welcome to the Documentation page!<br>
 Here you'll find all the extra things you need to know about my documentation.**<br><br>
 I was responsible to keep up with the process we went through to create our game.<br>
-Everything you see on my wiki on this page was written down by my team and I.<br>
+Everything you see on my wiki in this repository was written down by my team and I.<br>
 So everything you need to know is actually on this wiki, except for the process I went through.<br>
 Here you'll find a little bit about my process and the steps I took to create a clear overview of our project.<br><br>
 *From start to end*<br>
