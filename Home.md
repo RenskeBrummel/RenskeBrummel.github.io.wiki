@@ -13,6 +13,6 @@ Maartje Tjeerdsma [Front-end developer](https://github.com/RenskeBrummel/RenskeB
 <br>
 Pleun de Vries [Front-end developer](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Front-end)
 <br>
-Renske Brummel [Head documentation](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Documentation)
-<br>
 Hannah van Weerden [Product owner](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Product-owner)
+<br>
+Renske Brummel [Head documentation](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Documentation)
