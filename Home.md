@@ -1,4 +1,4 @@
-**Welcome to Bingo!**<br><br>
+**Welcome to Bingo!**<br>
 Here you'll find all the steps we took to create our game and who made the steps.<br>
 We're creating our game with the programs Unity and GitHub.<br>
 We also made a page with all the [rules](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Rules) of our game and how to play the game.
