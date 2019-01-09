@@ -9,9 +9,13 @@ They create the cards with the numbers, the buttons and the words.<br>
 
 *Main card*<br>
 Their first task was creating our main bingo card.<br>
-They decided that we could use a template already created by Unity.<br>
-After Maartje and Pleun got the card (a plane) on screen, all they had to do was getting numbers on the card. But this was harder than it seemed.<br>
-We first had to make sure we could get the numbers on the card.<br>
+They decided that they could just import a picture from Google.<br>
+After they had imported the picture and put it on screen they stuck a 3D-object to the picture, a plane.<br> In the 3D-object they stuck the picture to they made another plane so they could create numbers or text on the bingo card.<br>
+You have to move the new object to the first one you made and make it 'a child' of the first plane.<br>
+The next step was to get text on the plane, for that they had to the meshfilter that was already there on the 'childplane', and put a new component on there. This component is a new mesh filter called mesh-text.
+<br>When you add the component you can find the text-mesh underneath the mesh header.<br>
+Now you can put anything you want in your text space and it will appear on the 3D-object and on the bingo card.<br> 
+After that you have to add the script created by the back-end developers to generate the random numbers.<br>
 Than the frontend had to be linked to the backend.<br>
 And finally, you also have to make sure there is a button, where the player can click, when he or she has bingo.<br>
 
