@@ -1,3 +1,5 @@
+
+***
 **Welcome to our Front-end page!
 <br>
 Here you'll find everything you want to know about the codes we used for our frontend.**<br><br>
@@ -24,9 +26,7 @@ At first they created a second plane. They chose for the 3D-object cube and spre
 After that you place the 3D-object 'Sphere' in your 'Bingobak'. Copy the 'Sphere' to create 5 columns with 14 rows underneath it. Now you have 70 balls laying on your 'Bingobak'. Every row ball in the row gets its own colour corresponding with the colour of the letter of the word bingo or whatever colour you want.<br>
 Now we have to make sure every ball gets a number on it. When that number comes out of the number generator the ball with that number on it changes colour. This way the player can make sure they crossed off the correct numbers on their bingo card.
 
-
 *Wheel*<br>
 The third goal for the front-end developers was creating a bingo wheel where the balls with the random generated numbers would come out of. We haven't been able to achieve this goal, but you could try to create one yourself as an extention.<br>
 You could try to create on yourself with the objects available in Unity, or you could import a picture from Google and stick it to a plane like we did with the main bingo card.
-
 
