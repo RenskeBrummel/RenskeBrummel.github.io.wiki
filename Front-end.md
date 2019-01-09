@@ -26,9 +26,7 @@ Now we have to make sure every ball gets a number on it. When that number comes 
 
 
 *Wheel*<br>
-Our third task was to make our wheel, the wheel that generates the numbers for the bingo.<br>
-We made the wheel at the end, because we wanted to be able to create the random numbers first.<br>
-The back-end developers tried to generate those random numbers.<br>
-Once we had those random numbers, we were able to make a wheel.<br>
+The third goal for the front-end developers was creating a bingo wheel where the balls with the random generated numbers would come out of. We haven't been able to achieve this goal, but you could try to create one yourself as an extention.<br>
+You could try to create on yourself with the objects available in Unity, or you could import a picture from Google and stick it to a plane like we did with the main bingo card.
 
 
