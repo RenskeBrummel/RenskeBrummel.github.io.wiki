@@ -9,5 +9,3 @@ We worked very close together to make sure the project would go as planned.<br>
 Hannah was the one we went to if there was a problem that we couldn't fix ourselves.<br>
 Everyone was happy with the way we worked together, so there were no problems within the group.
 <br>
-
-*Connecting GitHub and Unity*
