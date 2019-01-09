@@ -8,3 +8,5 @@ The first thing our backend developers wanted to do, was create a random number 
 The random number generator makes sure that every card gets a new set of random numbers.<br>
 This generator also provides a ball with a number that hasn't occured yet.<br>
 The back-end developers also make sure you can click on every number to cross it off.<br>
+The main Bingo cart has 5 rows. Every row gets 5 numbers within their range.<br>
+The first row can get the number 1 
