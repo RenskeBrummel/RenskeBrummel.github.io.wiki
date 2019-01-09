@@ -17,7 +17,8 @@ Pleun de Vries [Front-end developer](https://github.com/RenskeBrummel/RenskeBrum
 <br>
 Renske Brummel [Head documentation](https://github.com/RenskeBrummel/RenskeBrummel.github.io/wiki/Documentation)
 
-*Your first steps*
-Your first step will be downloading the [Github desktop](https://desktop.github.com/) and [Unity](https://unity3d.com/get-unity/download) on the device you're working on. After that you go to the [Github](https://github.com/) website and sign up. After you've made an account you have to create your first repository. You're going to have to give your repository a name and a short description. You can decice for yourself if you want to make your repository public or private. Also make sure you turn on the gitignore for Unity. This makes sure you don't include unnecessary code in your project.<br>
+*Your first steps*<br>
+Your first step will be downloading the [Github desktop](https://desktop.github.com/) and [Unity](https://unity3d.com/get-unity/download) on the device you're working on. After that you go to the [Github](https://github.com/) website and sign up. After you've made an account you have to create your first repository.<br>
+You're going to have to give your repository a name and a short description. You can decice for yourself if you want to make your repository public or private. Also make sure you turn on the gitignore for Unity. This makes sure you don't include unnecessary code in your project.<br>
 Create an account on Unity (you can use your Google account if you want) too and create a new project and make sure to save it in a place where you can easily find it.<br>
 Now open your Github desktop and sign in with the account you just made. Choose the option to clone
