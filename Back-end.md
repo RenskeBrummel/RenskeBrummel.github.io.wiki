@@ -9,4 +9,6 @@ The random number generator makes sure that every card gets a new set of random 
 This generator also provides a ball with a number that hasn't occured yet.<br>
 The back-end developers also make sure you can click on every number to cross it off.<br>
 The main Bingo cart has 5 rows. Every row gets 5 numbers within their range.<br>
-The first row can get the number 1 
+The first row can get the numbers 1 to 14, the second row can get 15 to 21 and so on.<br>
+This is also done by the back-end developers.<br>
+
