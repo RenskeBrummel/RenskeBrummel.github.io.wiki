@@ -3,15 +3,19 @@ Here you'll find all the things you want to know about the codes we used for our
 Our back-end developer is responsible for our underlying codes.<br>
 The back-end developer makes sure that everything you actually can't see while playing the game is in place.<br>
 Maud is our hero in giving our objects a purpose and blowing life into our game.<br><br>
+
 *Number generator*<br>
-The first thing our back-end developers wanted to do, was create a random number generator.<br>
-The random number generator makes sure that every card gets a new set of random numbers.<br>
-This generator also provides a ball with a number that hasn't occurred yet.<br>
-
-*Main card*
-The back-end developers also make sure you can click on every number to cross it off.<br>
-The main Bingo cart has 5 columns. Every row gets 5 numbers within their range.<br>
-The first row can get the numbers 1 to 14, the second row can get 15 to 21 and so on.<br>
-A number can only occur once per Bingo card.<br>
-
+At first Maud helped setting up the main bingo card as fast as possible so she could get to her own tasks.<br>
+When the bingo card was set up and the boxes of the bingo card were ready she could create a script for the boxes to generate a random number when the game is set up.<br>
+She created a script to generate these random numbers and origionally you could choose a random number from 1 to 70.<br> The chance that the same number could come up twice is very big, and to create a script that eliminates the fact that two of the same numbers could come up was not our priority, and quite difficult to create.<br>
+So Maud decided to give every column under one of the letters of the word bingo their own script and a certain range of numbers that could come up. So underneath the letter:<br>
+B numbers 1 to 14<br>
+I numbers 15 to 28<br>
+N numbers 29 to 42<br>
+G numbers 43 to 56<br>
+O numbers 57 to 70<br><br>
+So this was the number generator for the card, but we also needed a generator to provide a number to cross off on the card. Maud created another script to now generate one number between 1 and 70.<br>
+After that she made sure the generator didn't only show the number but also the letter paired up with the number.<br>
+So of a number within the range of the letter I would come up the generator also shows the letter.<br>
+She chose for that so the player knows where to look on their card to see if they can cross it off.
 
