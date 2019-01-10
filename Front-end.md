@@ -20,7 +20,7 @@ The next step was to get text on the plane, for that they had to delete the mesh
 Now you can put anything you want in your text space and it will appear on the 3D-object and on the bingo card.<br> 
 After that you have to add the script created by the back-end developers to generate the random numbers.<br> After that you make sure you copy this plane to all the other boxes of the bingo card, but make sure every column has a different script so the numbers that appear in column B are within it's range. 
 
-*Second card*<br>
+*Bingobak*<br>
 This second card shows all of the numbers available for the game.<br>
 At first they created a second plane. They chose for the 3D-object cube and spread it out to become a flat rectangle. After that you can give it every colour or pattern you want. Maartje and Pleun chose to use the wooden pattern. You can drag the colour or pattern to the plane you made. This is how we call it your 'Bingobak'.<br>
 After that you place the 3D-object 'Sphere' in your 'Bingobak'. Copy the 'Sphere' to create 5 columns with 14 rows underneath it. Now you have 70 balls laying on your 'Bingobak'.<br>
@@ -28,7 +28,4 @@ Now we have to make sure every ball gets a number on it. For that we have to rem
 After that Maartje and Pleun decided to give every row of balls a colour. The colour of the row will correspond with the colour of one of the letters of the word bingo. They chose for that because the numbers on the balls are in the range of the letter.<br>
 The idea behind the colours was that the colour of the the ball would change if a number corresponding with the number in the 'Bingobak' would come out of the random number generator. In that way the player can easily see which number has come out of the generator and didn't miss one.
 
-*Wheel*<br>
-The third goal for the front-end developers was creating a bingo wheel where the balls with the random generated numbers would come out of. We haven't been able to achieve this goal, but you could try to create one yourself as an extention.<br>
-You could try to create on yourself with the objects available in Unity, or you could import a picture from Google and stick it to a plane like we did with the main bingo card.
 
