@@ -13,7 +13,7 @@ B numbers 1 to 14<br>
 I numbers 15 to 28<br>
 N numbers 29 to 42<br>
 G numbers 43 to 56<br>
-O numbers 57 to 70<br><br>
+O numbers 57 to 70<br>
 So this was the number generator for the card, but we also needed a generator to provide a number to cross off on the card. Maud created another script to now generate one number between 1 and 70.<br>
 After that she made sure the generator didn't only show the number but also the letter paired up with the number.<br>
 So of a number within the range of the letter I would come up the generator also shows the letter.<br>
