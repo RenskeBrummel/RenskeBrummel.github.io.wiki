@@ -5,7 +5,7 @@ Here you'll find everything we had planned to Achieve, but haven't been able to.
 The purpose of the game ofcourse is to cross off a row vertically, horizontally or diagional on your bingo card.<br>
 This isn't possible if you click on the number and nothing happends ofcourse, but crossing off the number isn't the most important. The most important thing is that the game remembers that you crossed it off and that the computer woul've known it at the moment you have bingo.
 
-*Wheel*
+*Wheel*<br>
 The wheel is just a lay out expansion. You could make an object or import an image from Google and stick it to a plane.
 
 *Button*<br>
