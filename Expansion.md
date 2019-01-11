@@ -21,4 +21,7 @@ We would've made a script and stick it to every column of numbers.
 We woul've wanted to put in a timer. This way you'll have to get a bingo whitin a certain amount of time.<br>
 The expansion on this is that this way you could also give time penalties.<br>
 For instance when the player clicks on a number that hasn't been generated yet they would recieve a time penalty.<br>
-This way we could encourage the player to obey the rules
+This way we could encourage the player to obey the rules<br><br>
+
+*Winner*
+We wanted to make sure someone could win if they crossed off a row of numbers vertically, horizontally or diagonal on the main card. You could create a script with a win factor and stick it to this card.
