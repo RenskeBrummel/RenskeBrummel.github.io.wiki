@@ -21,5 +21,5 @@ She chose for that so the player knows where to look on their card to see if the
 
 *Crossing off numbers*<br>
 After the presentation Maud made sure the player could cross of the numbers on the main card.
-If you'd click on a number on the card it the box the number is in would change colour, so you crossed it off.
+If you'd click on a number on the card it the box the number is in would change colour(the colour corresponding with the colour of the letter), and stay that colour. So now you crossed off the number, but we couldn't manage to make sure the player wins when a row is crossed of horizontally, vertically or diagonal.
 
