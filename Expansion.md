@@ -6,10 +6,12 @@ The purpose of the game ofcourse is to cross off a row vertically, horizontally 
 This isn't possible if you click on the number and nothing happends ofcourse, but crossing off the number isn't the most important. The most important thing is that the game remembers that you crossed it off and that the computer woul've known it at the moment you have bingo.
 
 *Wheel*
+The wheel is just a lay out expansion. You could make an object or import an image from Google and stick it to a plane.
 
 *Button*<br>
 Now you only get new radom numbers when you start over the game, so you couldn't actually play it this way.<br>
 We wanted to create a button where the player could click on. When the player has clicked on the button the random number generator would provide a new number to cross off of your main card.
+We did have a button but it didn't do anything yet.
 
 *Change of colour*<br>
 Like I've stated in the Front End page the plan was to change the colour of the balls in the 'Bingobak' after the number corresponding with the number on the 'Bingobak' came out of the number generator. We didn't get to that, but you could try to yourself.<br>
