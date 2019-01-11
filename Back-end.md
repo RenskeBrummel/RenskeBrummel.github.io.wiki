@@ -16,6 +16,10 @@ G numbers 43 to 56<br>
 O numbers 57 to 70<br>
 So this was the number generator for the card, but we also needed a generator to provide a number to cross off on the card. Maud created another script to now generate one number between 1 and 70.<br>
 After that she made sure the generator didn't only show the number but also the letter paired up with the number.<br>
-So of a number within the range of the letter I would come up the generator also shows the letter.<br>
-She chose for that so the player knows where to look on their card to see if they can cross it off.
+So if a number within the range of the letter I would come up the generator also shows the letter.<br>
+She chose for that so the player knows where to look on their card to see if they can cross it off.<br><br>
+
+*Crossing off numbers*<br>
+After the presentation Maud made sure the player could cross of the numbers on the main card.
+If you'd click on a number on the card it the box the number is in would change colour, so you crossed it off.
 
